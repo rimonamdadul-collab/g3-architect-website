@@ -7,3 +7,130 @@
   font-weight: <weight>;
   font-style: normal;
 }
+.display-flex{
+    display: flex;
+}
+.bg-light{
+    background-color: rgba(255, 144, 14, 0.1);
+    
+}
+.navber{
+    justify-content: space-between;
+    align-items: center;
+}
+.header{
+    font-size: 2.9rem;
+}
+nav ul li {
+    list-style: none;
+  
+    font-size: 17px;
+    margin-right: 33px;
+}
+ul a{
+    text-decoration: none;
+     color: #424242;
+     font-size: 1.8rem;
+}
+.banner, .navber{
+    max-width: 1340px;
+    margin: 0 auto;
+}
+.banner{
+    margin: 0 auto;
+    
+}
+.banner-content{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    margin-bottom: 50px;
+    
+}
+.banner-title{
+    font-size: 4rem;
+    font-weight: 700;
+    color: rgba(19, 19, 19, 1);
+    /* max-width: 860; */
+}
+.banner-discription{
+    color: #727272;
+    font-size: 16px;
+    
+}
+.btn-primary{
+    font-size: 1.25rem;
+    font-weight: 600px;
+    color: #FFFFFF;
+    border-radius: 8px;
+    padding: 20px 25px;
+    background-color: #FF900E;
+    border: none;
+}
+.image{
+    width: 90%;
+    padding: 0 100px 40px 70px;
+grid-template-columns: repeat
+}
+main {
+ max-width: 1340px;
+ margin: 0 auto;
+}
+.teams{
+    align-items: center;
+    margin-top: 130px;
+}
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+.our-features{
+    max-width: 530px;
+    margin-left: 70px;
+}
+.section-title{
+    font-size: 2.8rem;
+}
+#Quick-list{
+    font-weight: 500px;
+    color: #727272;
+}
+#of-our{
+color: rgba(19, 19, 19, 1);
+width: bold;
+}
+#features{
+    color: #FF900E;
+}
+.features-description{
+    color: rgba(114, 114, 114, 1);
+    font-weight: ;
+    font-size: 1rem;
+}
+@media screen and (max-width: 576px) {
+    .navber,
+     .nav-link,
+     .teams {
+    flex-direction: column;
+    }
+    .team-img-container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+.image{
+    width: 100%;
+    padding-left: 7px;
+}
+.our-features{
+margin-left: 20px;
+}
+}
+@media screen and (min-width: 576px) and (max-width: 992px) {
+    .teams{
+        flex-direction: column;
+        margin-left: 30px;
+    }
+}
+    
+    
+    
